@@ -5,13 +5,13 @@ This repository showcases my ICT lab assignments, covering MS Word, MS Excel and
 
 
 My Details
-Name: Chaudhry Abdul Ghani
+Name: 
 University: University of Engineering and Technology (UET), Lahore
 Program: BSc Computer Engineering
 Semester: 1st
-Roll Number: 2026-CE-47
-Section: A
-Submitted to: Ms Aqsa Illyas
+Roll Number: 
+Section: 
+Submitted to: 
 
 
 
